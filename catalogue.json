@@ -8,13 +8,13 @@
       "moduleIdentity": "SP-MUS-3902-SC-PUBLIC-TEST",
       "moduleIdentityNumber": 3902,
       "contentType": "music",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "releaseTrack": "staging",
-      "file": "SoundCloud-Public-Test-0.2.0.zip",
-      "sha256": "ff9a25416dd5b22372c7ab22bad8d62e1dfff6db40b05f3773bff98a88d03d64",
-      "publishedAt": "2026-12-05T17:09:25.832245+00:00",
+      "file": "SoundCloud-Public-Test-0.2.1.zip",
+      "sha256": "aee0bde8fb61f5bfb50db0d95bcdeaa983d9bbd22325578b7eec5b223ba74ec0",
+      "publishedAt": "2026-12-05T17:19:18.394250+00:00",
       "changelog": [
-        "Experimental direct public-track adapter. No downloads."
+        "Resolve catalogue title/artist IDs with strict recording matching. No downloads."
       ],
       "presentation": {
         "category": "Music",
