@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "repository": "SoundCloud Public Test",
+  "modules": [
+    {
+      "moduleId": "sc-public-test-v1",
+      "moduleFamilyId": "sc_public_test",
+      "moduleIdentity": "SP-MUS-3902-SC-PUBLIC-TEST",
+      "moduleIdentityNumber": 3902,
+      "contentType": "music",
+      "version": "0.2.0",
+      "releaseTrack": "staging",
+      "file": "SoundCloud-Public-Test-0.2.0.zip",
+      "sha256": "ff9a25416dd5b22372c7ab22bad8d62e1dfff6db40b05f3773bff98a88d03d64",
+      "publishedAt": "2026-12-05T17:09:25.832245+00:00",
+      "changelog": [
+        "Experimental direct public-track adapter. No downloads."
+      ],
+      "presentation": {
+        "category": "Music",
+        "purpose": "Private compatibility test",
+        "recommended": false,
+        "language": "Multi-language"
+      }
+    }
+  ],
+  "disabledModules": []
+}
